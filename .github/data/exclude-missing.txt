@@ -16,3 +16,7 @@
             arch: loongarch64
           - release: "26.7"
             arch: armv7
+          - release: "26.7"
+            arch: powerpc
+          - release: "26.7"
+            arch: alpha
